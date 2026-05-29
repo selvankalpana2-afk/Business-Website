@@ -1,0 +1,27 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Plus Jakarta Sans", sans-serif;
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  
+  --color-artistic-bg: #F4F4F1;
+  --color-artistic-dark: #121212;
+  --color-artistic-muted: #E0E0DB;
+  --color-artistic-accent: #2563EB;
+}
+
+/* Base style resets and customizations */
+body {
+  font-family: var(--font-sans);
+  background-color: #F4F4F1;
+  color: #121212;
+  scroll-behavior: smooth;
+}
+
+/* Custom interactive line-through link animation */
+.hover-line-through:hover {
+  text-decoration: line-through;
+}

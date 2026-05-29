@@ -1,0 +1,6 @@
+{
+  "name": "Business Website",
+  "description": "A professional business website featuring interactive ROI estimation, custom solutions consulting, pricing comparison, and an AI-powered concierge.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
